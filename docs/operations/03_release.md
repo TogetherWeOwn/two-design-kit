@@ -10,6 +10,8 @@ The kit publishes nothing to a registry and deploys nothing. A release is an ann
 
 ## Cutting a release
 
+Agents may cut a release themselves whenever they are working toward a specific release; it needs no separate approval.
+
 1. On an up-to-date `main`, run `vp run check` and confirm it passes.
 2. Bump `version` in `package.json` and add the `CHANGELOG.md` entry in a normal PR.
 3. After it merges, tag the merge commit and push the tag:

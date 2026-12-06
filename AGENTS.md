@@ -8,7 +8,7 @@ two-design-kit is the design source of truth for the TWO product (two-web-next a
 - Accessibility is a rule, not a goal: every text pair reaches 4.5:1 and every non-text pair 3:1 (`tokens/contrast.json`).
 - Design decisions go to the UX Designer. If the kit doesn't cover something, add it here; never invent it in a product repo.
 
-## A note from TODO(owner): owner first name
+## A note from Ricky
 
 I like ambitious ideas, simple systems, and software that feels obvious. Do not preserve complexity just because it already exists. Do not introduce machinery because it looks architecturally impressive. Understand the real constraint, then fight for the smallest model that makes the correct behavior unsurprising.
 
