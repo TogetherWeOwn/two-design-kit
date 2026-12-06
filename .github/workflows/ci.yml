@@ -2,8 +2,7 @@
 #
 # The token pipeline (validate -> build -> drift -> contrast -> ts/rust/test)
 # runs when token areas change; lint always runs. The required checks are
-# `ci-ok` (this file), `gitleaks` (gitleaks.yml), `pr-lint` (pr-lint.yml)
-# and Devin Review. Never add workflow-level `on: pull_request: paths:`
+# `ci-ok` (this file), and `gitleaks` (gitleaks.yml). Never add workflow-level `on: pull_request: paths:`
 # here: it would suppress the required `ci-ok` check.
 
 name: CI
