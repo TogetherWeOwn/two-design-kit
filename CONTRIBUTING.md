@@ -7,8 +7,7 @@ The same contract applies to humans and AI agents.
 - Squash-merge only. Each PR is one logical change.
 - PR title = Conventional Commits header: `type(scope): summary`, at most 100
   characters, no trailing period. Release automation reads these headers.
-- Use the [PR template](.github/pull_request_template.md), in short, active
-  sentences. Always fill in Attestation.
+- Use the [PR template](.github/pull_request_template.md) (What / Why / How tested).
 - Link a public GitHub issue with `Closes #123`, or describe the problem in
   the PR. No card reference is required.
 - Keep references public-safe. No internal tracker IDs, instance links,
@@ -24,5 +23,5 @@ The same contract applies to humans and AI agents.
 
 ## Checks
 
-`main` requires `ci-ok`, `gitleaks`, `pr-lint` and Devin Review. CodeRabbit
+`main` requires `ci-ok`, `gitleaks` and Devin Review. CodeRabbit
 is advisory: answer each finding, never wait for it.
