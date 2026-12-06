@@ -1,0 +1,4 @@
+interface:
+  display_name: "TWO Design Kit Testing"
+  short_description: "Run every token gate and look at the outputs"
+  default_prompt: "Use $check-tokens to verify the change in TWO Design Kit."

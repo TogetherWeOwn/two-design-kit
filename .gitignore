@@ -1,0 +1,26 @@
+node_modules
+.bun
+.turbo
+.DS_Store
+*.log
+*.tsbuildinfo
+.env
+.env.local
+build/
+.logs/
+release/
+release-mock/
+.t3
+.idea/
+# Mockup inputs: OFL fonts are installed locally, built pages are regenerated
+mockups/src/fonts/
+mockups/src/*.html
+node_modules/
+.alchemy/
+*.log
+.env*
+!.env.example
+
+# pnpm content-addressable store; never belongs in the repo.
+.pnpm-store/
+

@@ -1,0 +1,39 @@
+# two-design-kit
+
+The design source of truth for the TWO product, used by two-web-next and two-bot-next only. Tokens are authored in [W3C Design Tokens (DTCG)](https://www.designtokens.org/) format under `tokens/`, and a [Style Dictionary 5](https://styledictionary.com/) build emits them as CSS, TypeScript and Rust in `dist/`. Specs for components, page templates, voice, accessibility and Discord surfaces are in [`docs/`](./docs/README.md); renders in `mockups/png/`.
+
+Current theme: **Ember Hours** (seeded in v0.1.0; the UX Designer owns token content after that).
+
+## Documentation
+
+- [Design specs](./docs/README.md)
+- [Pinning and updating](./docs/user/install.md)
+- [Architecture and the gates](./docs/internals/01_architecture.md)
+- [Release](./docs/operations/03_release.md)
+
+[All docs](./docs/README.md) has the full list.
+
+## Contributing
+
+We have limited review capacity. Small, focused fixes are the most likely to be merged. Features need an approved discussion first.
+
+- Read [CONTRIBUTING.md](./CONTRIBUTING.md) before you report a bug or open a pull request.
+- Put feature requests in [Ideas](https://github.com/TogetherWeOwn/two-design-kit/discussions/categories/ideas).
+- Build from source with the [development runbook](./docs/operations/00_development.md#first-checkout). The [architecture overview](./docs/internals/01_architecture.md) explains how it works.
+
+## License
+
+The source code in this repository is licensed under the [MIT License](./LICENSE).
+
+## Trademarks and forks
+
+The MIT license applies **only to the source code**. It does not grant any rights to TogetherWeOwn's trademarks, branding, or trade dress, including the **TWO Design Kit** name, wordmark, logos, and application icons.
+
+If you fork, redistribute, or build on TWO Design Kit's source code:
+
+- **Use your own branding.** Replace the TWO Design Kit name, wordmark, logos, and application icons in any public fork, redistributed build, website, package, or app store listing.
+- **Be explicitly clear that your project is unofficial.** Do not use the TWO Design Kit name, wordmark, logo, or branding in your own projects without making it unmistakably clear that your project is unofficial and not affiliated with or endorsed by TogetherWeOwn
+
+Using our name, wordmark, logo, or branding in a way that suggests official status or affiliation is trademark infringement and unlawful. **Any project indicating or implying that it is an official version of TWO Design Kit when it is not will be pursued to the full extent of the law.**
+
+See [TRADEMARK.md](./TRADEMARK.md) for the full trademark and branding policy.

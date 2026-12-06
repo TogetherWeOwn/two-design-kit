@@ -2,25 +2,42 @@
   "name": "two-design-kit",
   "version": "1.0.3",
   "private": true,
-  "type": "module",
   "description": "Ember Hours design tokens (W3C DTCG) with CSS, TypeScript and Rust builds.",
   "license": "MIT",
-  "engines": {
-    "node": ">=22"
-  },
+  "type": "module",
   "scripts": {
+    "prepare": "vp config --no-agent",
+    "dev": "node scripts/dev-runner.ts",
     "build": "node scripts/build.mjs",
     "validate": "node scripts/validate-dtcg.mjs",
     "contrast": "node scripts/contrast-check.mjs",
     "drift": "node scripts/check-drift.mjs",
     "check:ts": "tsc --noEmit -p tsconfig.check.json",
+    "typecheck": "tsc --noEmit -p tsconfig.check.json && tsc --noEmit -p tsconfig.json",
+    "tc": "vp run typecheck",
+    "check": "vp run validate && vp run drift && vp run build && vp run contrast && vp run typecheck && vp run test",
+    "check:changed": "node scripts/check-changed.ts",
+    "lint": "vp lint --report-unused-disable-directives",
+    "knip": "knip",
+    "knip:check": "node scripts/knip-check.ts",
+    "knip:production": "knip --production",
     "test": "node --test test/tokens.test.mjs",
-    "lint": "biome ci .",
-    "check": "npm run validate && npm run drift && npm run build && npm run contrast && npm run check:ts && npm test"
+    "test:cached": "node scripts/test-cached.ts",
+    "fmt": "vp fmt",
+    "fmt:check": "vp fmt --check",
+    "sync:repos": "node scripts/sync-reference-repos.ts"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.4",
+    "@coderabbitai/config": "1.2.0",
+    "@effect/tsgo": "0.67.1",
+    "@types/node": "catalog:",
+    "knip": "6.34.0",
     "style-dictionary": "5.8.0",
-    "typescript": "5.9.3"
-  }
+    "typescript": "5.9.3",
+    "vite-plus": "catalog:"
+  },
+  "engines": {
+    "node": "24.22.3"
+  },
+  "packageManager": "pnpm@12.14.0"
 }

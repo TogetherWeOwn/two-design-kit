@@ -1,0 +1,6 @@
+---
+description: Cloud agent setup
+alwaysApply: true
+---
+
+Install the Vite+ CLI, then `vp i`. `vp run check` runs every gate. After editing `tokens/`, run `vp run build` and commit `dist/`.
