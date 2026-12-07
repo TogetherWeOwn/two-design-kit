@@ -1,0 +1,18 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  // Exported types are part of our contracts even before they have consumers.
+  "rules": { "types": "off", "nsTypes": "off" },
+  "workspaces": {
+    ".": {
+      "project": ["*.{js,mjs,cjs,ts,mts,cts}", "scripts/**/*.{ts,mjs}", "test/**/*.mjs"],
+      "entry": [
+        // CodeRabbit loads its configuration by filename.
+        ".coderabbit.config.ts",
+        "sd.config.mjs",
+        "scripts/*.{ts,mjs}",
+        "test/**/*.test.mjs",
+      ],
+    },
+    "oxlint-plugin-two": {},
+  },
+}
