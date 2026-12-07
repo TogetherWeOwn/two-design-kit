@@ -6,7 +6,7 @@ The [MIT License](./LICENSE) in this repository applies **only to the source cod
 
 TWO Gaming LLC owns the following marks and brand assets, whether registered or unregistered:
 
-- The names **Together We Own**, **TWO** and **Ember Hours**TODO(owner): and any logos or wordmarks.
+- The names **Together We Own**, **TWO** and **Ember Hours**, and any TWO or Ember Hours logos and wordmarks, including the TWO brand icon and horizontal lockup in `mockups/src/brand/`.
 
 ## Forks and derivative projects
 
@@ -26,7 +26,9 @@ Using the TWO Design Kit name, wordmark, logo, icons, or branding in your own pr
 
 The only official TWO Design Kit websites and distributions are:
 
-- Website: `https://togetherweown.com`. TODO(owner): other official accounts.
+- Websites: <https://togetherweown.com> and <https://two.gg>.
+- The TWO Discord server (<https://discord.gg/4GwEDNRTtx>).
+- Source code: the [TogetherWeOwn GitHub organization](https://github.com/TogetherWeOwn).
 
 ## Contact
 
