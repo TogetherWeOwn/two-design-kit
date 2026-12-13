@@ -108,6 +108,6 @@ Read the matching doc before changing code in that area; code review enforces th
 
 - Keep the build a plain Style Dictionary config plus small formats. A consumer-specific need is a new format, not a post-processing step in the consumer.
 - Inferred types over annotations. `any` is the enemy.
-- Use the pstack Comment Sicko exceptions. Make internal constraints clear in the code. Keep legal notices, public API contracts, necessary external constraints, permitted directives and issue or RFC links for constraints the code cannot express.
+- Use the pstack Comment Sicko exceptions. Make internal constraints clear in the code. Keep legal notices, public API contracts, necessary external constraints, permitted directives and issue or RFC links for constraints the code cannot express. The `two/no-low-value-comments` lint rule limits comments to four content lines. It exempts license notices and recognized directives.
 - Security matters, but do not over-index on dev-mode or maintainer-only features. Read [SECURITY.md](SECURITY.md) before auditing or triaging reports.
 - If a rule here fights the task in front of you, say so loudly and get a human sign-off before breaking it.
