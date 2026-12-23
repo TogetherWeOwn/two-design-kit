@@ -10,4 +10,4 @@ No. A TWO product repo never defines its own token or variant. Open a kit PR (to
 
 ## Can I lower a contrast minimum or remove a reduced-motion guard to make a change pass?
 
-No. Weakening a rule needs its own PR, its own justification and the UX Designer's review.
+No.

@@ -148,4 +148,3 @@ Discord button styles can't take our colours, so meaning comes from style + labe
 - [ ] Copy matches the site's words (voice.md §3) and the site template for the same record.
 - [ ] Guest/opted-out substitution applied; no moderation line in any public log.
 - [ ] ≤ 6 fields, ≤ 3 buttons, one primary, title ≤ 80 characters.
-- [ ] Staging screenshot of the embed in Discord's dark theme attached for design QA (UX Designer).

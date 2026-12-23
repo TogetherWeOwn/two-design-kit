@@ -23,11 +23,6 @@ Source of the design: the Ember Hours custom design and its visual-direction con
 Start with the [development runbook](./operations/00_development.md),
 [contribution policy](../CONTRIBUTING.md), and [trademark policy](../TRADEMARK.md).
 
-Internal docs preserve architectural decisions, trust boundaries, conventions, and cross-cutting
-traps that the source alone does not explain. Most code changes do not need an internal
-documentation update. Follow the [documentation rules](../AGENTS.md#documentation) before adding
-anything.
-
 ### Internals (in reading order)
 
 - [00 · Glossary](./internals/00_glossary.md)

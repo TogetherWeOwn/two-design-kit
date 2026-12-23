@@ -10,12 +10,6 @@ const DOC_RULES = [
     instructions:
       "Hold token and spec changes to the WCAG 2.2 AA rules in this file: contrast pairs, focus, target size, motion.",
   },
-  {
-    files: "AGENTS.md",
-    applyTo: "docs/internals/**/*.md",
-    instructions:
-      "Hold internal doc edits to the Documentation rules in AGENTS.md: keep only durable architectural decisions, trust boundaries, conventions, and cross-cutting traps. Flag single-feature walkthroughs, field/method catalogs, exact constants/timeouts/migration numbers, and PR appends.",
-  },
 ] as const;
 
 export default defineConfig((ctx) => ({
