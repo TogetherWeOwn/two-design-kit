@@ -2,7 +2,7 @@
 
 Every Ember Hours component: its job, anatomy, sizing, states, content rules and accessible name and role. Values are kit tokens (see [tokens.md](tokens.md)); a raw hex or pixel value in a component is a bug unless this page names it.
 
-**How to read a state table.** *Looks* is what changes on screen. *Does* is behaviour. A state not listed is not allowed to exist: if you need one, add it here first (see [AGENTS.md](../AGENTS.md) §5).
+**How to read a state table.** *Looks* is what changes on screen. *Does* is behaviour. A state not listed is not allowed to exist: if you need one, add it here first.
 
 **States every interactive component has**, unless its table says otherwise:
 

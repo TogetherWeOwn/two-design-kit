@@ -1,6 +1,6 @@
 # Idea bank
 
-Ideas from the other design runs that are **not in the Ember Hours build**. They are kept here so nothing is lost; **none of them is for building now.** To build one, a card goes through the Product Lead, and the UX Designer updates the kit first (tokens, component spec, templates) so the build matches Ember Hours.
+Ideas from the other design runs that are **not in the Ember Hours build**. They are kept here so nothing is lost; **none of them is for building now.** To build one, update the kit first (tokens, component spec, templates) so the build matches Ember Hours.
 
 **Sources**
 - **LL**: Living Lobby, the custom design from the first design run (its concept was concept C of that run). Retired as a plan by the owner on 2026-11-03.

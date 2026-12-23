@@ -21,10 +21,10 @@
 
 ## Changing the kit
 
-- **Tokens:** edit `tokens/*.tokens.json`; add any new colour pair to `tokens/contrast.json`; rebuild `dist/` in the same PR and name the visual effect in the PR body. Token content belongs to the UX Designer.
+- **Tokens:** edit `tokens/*.tokens.json`; add any new colour pair to `tokens/contrast.json`; rebuild `dist/` in the same PR.
 - **Components:** add the component or state to `docs/components.md` with anatomy, sizing, the state table, content rules and the accessible name and role, before any product PR uses it.
 - **Mockups:** regenerate the affected PNGs when a token or component changes how a page looks.
-- **Never weaken a rule to make a change pass:** a lower contrast minimum, a smaller target, a removed reduced-motion guard or a looser privacy rule needs its own PR, its own justification and the UX Designer's review.
+- **Never weaken a rule to make a change pass:** a lower contrast minimum, a smaller target, a removed reduced-motion guard or a looser privacy rule.
 
 ## Mockups
 
